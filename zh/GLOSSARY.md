@@ -784,6 +784,20 @@
 | GraphRAG | 图检索增强生成 | 基于知识图谱/图结构的 RAG，缩写保留 |
 | generative UI | 生成式 UI | 代理实时生成的可交互界面 |
 | agent identity / agent wallet | 代理身份 / 代理钱包 | 代理独立认证与支付能力，早期未定标准方向 |
+| SB 1047 / SB 53 | SB 1047 / SB 53 | 加州前沿 AI 法案；前者 2024 否决，后者 2025 成法（透明+事件上报） |
+| H20 / H200 (export control) | H20 / H200（出口管制语境） | NVIDIA 中国特供芯片及管制博弈；与硬件型号同名时按语境区分 |
+| Entity List | 实体清单 | 美国出口管制工具 |
+| Batch API | 离线批量接口 | 异步 24h 级窗口、约五折定价的推理接口 |
+| Jevons paradox | 杰文斯悖论 | 单位成本下降反而推高总消耗 |
+| machine unlearning | 机器遗忘 | 让已训练模型消除指定样本影响；SISA/近似遗忘两路线 |
+| Stargate | Stargate / 星际之门 | OpenAI 等合资的园区级 AI 基建项目，专名保留 |
+| digital therapeutics (DTx) | 数字疗法 | 有 RCT 证据、按医疗器械审批的软件治疗 |
+| self-driving laboratory (SDL) | 自驱动实验室 | 实验执行-测量-分析-规划全闭环的自动化实验室 |
+| generative NPC | 生成式 NPC | LLM 驱动对话与行为的游戏角色 |
+| virtual human / avatar | 数字人 / 虚拟人 | 形象层+对话层解耦的合成人物，深度合成须标识 |
+| AI appliance | AI 一体机 | 开箱机柜式私有化部署形态 |
+| ASIC (AI accelerator) | 专用集成电路 / AI 加速器 | Groq LPU、Cerebras WSE、云厂商自研芯片等 |
+
 
 ---
 
