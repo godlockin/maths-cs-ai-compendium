@@ -797,6 +797,13 @@
 | virtual human / avatar | 数字人 / 虚拟人 | 形象层+对话层解耦的合成人物，深度合成须标识 |
 | AI appliance | AI 一体机 | 开箱机柜式私有化部署形态 |
 | ASIC (AI accelerator) | 专用集成电路 / AI 加速器 | Groq LPU、Cerebras WSE、云厂商自研芯片等 |
+| Software 1.0 / 2.0 / 3.0 | 软件 1.0 / 2.0 / 3.0 | Karpathy 断代：手写代码 / 训练权重 / 自然语言与上下文构造行为 |
+| agentic software engineering | AI 原生软件工程 | 编码代理成为交付主体后的工程方法论，第 26 章主题 |
+| vibe coding | 氛围编程 / vibe coding | Karpathy 2025-02 提出；自然语言驱动、人审结果的开发方式，英文术语常保留 |
+| spec-driven development | 规格驱动开发 | 先写机器可读规格，代理按规格实现并自验 |
+| eval-driven development | 评测驱动开发 | 以评测集而非手工点击作为代理迭代的回归基线 |
+| FinOps for AI | AI FinOps / 智能体成本治理 | token 预算、配额、单位任务成本的财务运营实践 |
+
 
 
 ---
