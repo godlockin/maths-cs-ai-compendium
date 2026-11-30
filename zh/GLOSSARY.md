@@ -769,6 +769,21 @@
 | binder | 结合分子 | 蛋白设计产物 |
 | de novo enzyme | 从头酶 | |
 | wet-lab validation | 湿实验验证 | 实验验证 |
+| super agent / SuperAgent | 超级代理 | 2026 新范式；长时程、主动触发、harness 化、独立工作区、检查点式人工介入 |
+| chief of staff (orchestrator) | 幕僚长 / 参谋长 | 社区设计模式，非学术标准术语；专职编排代理 |
+| context engineering | 上下文工程 | 管理代理每一步可见的全部上下文，区别于 prompt engineering |
+| harness (agent harness) | 代理外壳 / harness | 模型之外的编排、沙箱、技能、回放与可观测层；高频语境保留英文 |
+| stateless reducer | 无状态归约器 | 代理本身无状态，(旧状态, 事件) → 新状态，状态全部外置 |
+| ambient agent | 环境式代理 / 后台代理 | 常驻、事件驱动、后台静默执行 |
+| Software 3.0 | 软件 3.0 | Karpathy 提法：自然语言成为软件构造媒介 |
+| shadow AI | 影子 AI | 类比 shadow IT，未经批准自行接入的代理/模型服务 |
+| ontology | 本体 | 领域实体、属性、关系与约束的显式可计算规格；schema 层 |
+| semantic layer | 语义层 | 业务概念到数据的受治理映射层（指标口径、实体关系） |
+| RDF / OWL / SPARQL | RDF / OWL / SPARQL | 语义网技术栈：三元组表示 / 本体语言 / 查询语言，缩写保留 |
+| knowledge graph | 知识图谱 | 按本体填充的实例数据层；与本体非同义词 |
+| GraphRAG | 图检索增强生成 | 基于知识图谱/图结构的 RAG，缩写保留 |
+| generative UI | 生成式 UI | 代理实时生成的可交互界面 |
+| agent identity / agent wallet | 代理身份 / 代理钱包 | 代理独立认证与支付能力，早期未定标准方向 |
 
 ---
 
