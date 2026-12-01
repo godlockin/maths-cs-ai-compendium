@@ -78,8 +78,16 @@ def scan_write_plumbing(report: AuditReport, file: Path, kind: str) -> None:
     if not lines:
         report.add("WRITE", "ERROR", file, "文件为空")
         return
-    if not lines[0].startswith("# "):
-        report.add("WRITE", "ERROR", file, f"首行非 H1: {lines[0][:60]!r}")
+    body = lines
+    if lines[0] == "---":
+        try:
+            body = lines[lines.index("---", 1) + 1:]
+        except ValueError:
+            report.add("WRITE", "ERROR", file, "YAML front matter 缺少结束分隔符")
+            return
+    first = next((line for line in body if line.strip()), "")
+    if not first.startswith("# "):
+        report.add("WRITE", "ERROR", file, f"正文首行非 H1: {first[:60]!r}")
     last = lines[-1].strip() if lines else ""
     if last.endswith(("}", "]", "\")", "\"", "```")) and not last.startswith("#"):
         report.add("WRITE", "WARN", file, f"末行疑似截断/代码残留: {last[:60]!r}")
