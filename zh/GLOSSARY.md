@@ -810,6 +810,12 @@
 | RAG / GraphRAG | 检索增强生成 / 图检索增强 | 缩写保留；后者基于图结构组织检索
 | agent discovery | 代理发现 | 用户或代理找到合适代理/工具的机制，代理商店与 registry
 | ambient computing | 环境计算 | 常驻、事件驱动、后台静默的计算形态，与 ambient agent 同源
+| data farm (embodied) | 数据农场 / 采集工厂 | 工业化生产机器人训练数据的遥操作采集设施，区别于仿真实验设计义的 data farming |
+| cross-embodiment | 跨本体 | 策略在不同硬件结构的机器人之间迁移的能力 |
+| LAWS | 致命自主武器系统 | Lethal Autonomous Weapons Systems，可独立搜索并交战目标的自主武器 |
+| human-in/on/out-of-the-loop | 人在回路/监督环/环外 | 人机决策权分配的三级自主模式 |
+| dual-use technology | 军民两用技术 | 同时具备民用与军事用途的技术 |
+| ISR / C4ISR | 情报监视侦察 / 指挥控制一体化 | Intelligence, Surveillance, Reconnaissance 及指挥控制体系，缩写保留 |
 
 
 
