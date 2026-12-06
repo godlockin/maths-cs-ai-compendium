@@ -803,6 +803,14 @@
 | spec-driven development | 规格驱动开发 | 先写机器可读规格，代理按规格实现并自验 |
 | eval-driven development | 评测驱动开发 | 以评测集而非手工点击作为代理迭代的回归基线 |
 | FinOps for AI | AI FinOps / 智能体成本治理 | token 预算、配额、单位任务成本的财务运营实践 |
+| compute stack | 算力堆栈 | 制造/芯片/互联/机房/能源/规则资本六层结构
+| sovereign AI | 主权 AI | 国家或区域自主可控的算力、模型与数据体系
+| agentic commerce | 代理商务 | 代理自主完成发现、信任、支付与履约的商务形态
+| knowledge engineering | 知识工程 | 知识获取、建模、治理的工程学科，三次浪潮演进
+| RAG / GraphRAG | 检索增强生成 / 图检索增强 | 缩写保留；后者基于图结构组织检索
+| agent discovery | 代理发现 | 用户或代理找到合适代理/工具的机制，代理商店与 registry
+| ambient computing | 环境计算 | 常驻、事件驱动、后台静默的计算形态，与 ambient agent 同源
+
 
 
 
